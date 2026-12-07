@@ -30,8 +30,8 @@
 
 ** Research interests
 #+ATTR_HTML: :class nospace-list
-- Amorphous solids
 - Relaxation dynamics near the glass transition
+- Amorphous solids
 - Efficient sampling methods
 - Energy landscapes
 - High-performance computing, efficient implementation of molecular simulations
