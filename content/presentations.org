@@ -1,6 +1,9 @@
 #+title: List of presentations
 
 * 2026
+- ガラス形成における不均一性と高速度シミュレーション\\
+  白石薫平\\
+  nano tech 第26回 国際ナノテクノロジー総合展・技術会議、オンライン・東京ビッグサイト（2026年12月16日）
 - 機械学習ポテンシャルを用いたナトリウムケイ酸塩ガラスの動的不均一性解析\\
   白石薫平、野沢陸太、南谷英美\\
   第40回分子シミュレーション討論会、B-102S、九州大学医学部 百年講堂（2026年12月7日）
@@ -10,6 +13,9 @@
 - Dynamical heterogeneities in sodium silicate melts at ab initio accuracy\\
   Kumpei Shiraishi\\
   [[https://ins.sjtu.edu.cn/seminars/2816][Seminar at the Institute of Natural Science]], Shanghai Jiao Tong University, Shanghai, China (2 Jun 2026)
+- ガラス形成における不均一性と高速度シミュレーション\\
+  白石薫平\\
+  nano tech 第25回 国際ナノテクノロジー総合展・技術会議、オンライン・東京ビッグサイト（2026年1月28日）
 - Benchmarking thermostat algorithms in molecular dynamics simulations of a binary Lennard-Jones glass-former model\\
   Kumpei Shiraishi, Emi Minamitani, Kang Kim\\
   [[https://www.sanken.osaka-u.ac.jp/events-sympo/29th-sympo][The 29th SANKEN International Symposium]], Nakanoshima Center, University of Osaka, Japan (9 Jan 2026)
